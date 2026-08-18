@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AFRICA QUIZ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- HOME -->
+        <section id="home" class="screen active">
+
+            <div class="logo">🌍</div>
+
+            <h1>AFRICA QUIZ</h1>
+
+            <p>Scegli una categoria</p>
+
+            <div class="categories">
+
+                <button onclick="startQuiz('paesi')">
+                    🌍 Paesi africani
+                </button>
+
+                <button onclick="startQuiz('capitali')">
+                    🏛️ Capitali
+                </button>
+
+                <button onclick="startQuiz('cibo')">
+                    🍲 Cibo africano
+                </button>
+
+                <button onclick="startQuiz('cultura')">
+                    🎭 Cultura
+                </button>
+
+                <button onclick="startQuiz('calcio')">
+                    ⚽ Calcio africano
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ -->
+        <section id="quiz" class="screen">
+
+            <div class="top">
+
+                <span id="questionNumber">
+                    Domanda 1/5
+                </span>
+
+                <span id="score">
+                    🏆 0
+                </span>
+
+                <span id="timer">
+                    ⏱️ 15
+                </span>
+
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <div class="card">
+
+                <h2 id="question">
+                    Domanda
+                </h2>
+
+                <div id="answers"></div>
+
+            </div>
+
+            <button
+                id="nextButton"
+                onclick="nextQuestion()"
+                disabled>
+
+                PROSSIMA DOMANDA →
+
+            </button>
+
+        </section>
+
+
+        <!-- RISULTATO -->
+        <section id="result" class="screen">
+
+            <div class="trophy">🏆</div>
+
+            <h1>QUIZ COMPLETATO!</h1>
+
+            <div id="finalScore">
+                0/5
+            </div>
+
+            <div id="percentage">
+                0%
+            </div>
+
+            <p id="resultMessage"></p>
+
+            <button onclick="goHome()">
+                🏠 CATEGORIE
+            </button>
+
+            <button onclick="restartQuiz()">
+                🔄 GIOCA ANCORA
+            </button>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
